@@ -1,0 +1,13 @@
+bin/
+bin-test/
+out/
+target/
+*.class
+*.jar
+fuentes.txt
+partidas.txt
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+.DS_Store
